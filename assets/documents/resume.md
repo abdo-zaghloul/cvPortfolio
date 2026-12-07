@@ -1,59 +1,75 @@
 # Abdulrahman Ahmed Zaghloul
 
-**Frontend Web Developer | React.js & Next.js Specialist**
+**Frontend Developer – React.js | Next.js**
 
 ---
 
 ## Contact Information
 
-- **Phone:** +20 114 263 1113
-- **Email:** abdozaghloul990@gmail.com
 - **Location:** Cairo, Egypt
-- **LinkedIn:** linkedin.com/in/abdulrahmanzaghloul
+- **Email:** abdozaghloul990@gmail.com
+- **Phone:** +201142631113
 - **GitHub:** github.com/abdo-zaghloul
+- **LinkedIn:** linkedin.com/in/abdulrahmanzaghloul
 
 ---
 
 ## Professional Summary
 
-Junior Frontend Developer specialized in React.js and Next.js, with hands-on experience building business websites and ERP systems. Passionate about clean code, performance optimization, and creating user-friendly interfaces. Actively improving skills and eager to grow within a professional development team.
+Frontend Developer specialized in React.js and Next.js, with hands-on experience building ERP systems, real estate platforms, and business dashboards for clients in Egypt and Saudi Arabia. Skilled in building reusable UI components, integrating RESTful APIs, optimizing performance with Next.js SSR/ISR, and managing complex state with React Query. Focused on clean architecture, role-based access control (RBAC), and delivering production-ready interfaces on tight timelines.
 
 ---
 
 ## Work Experience
 
-### Frontend Web Developer
-**ATAM DIGITAL SOLUTION** | Cairo, Egypt | August 2025 – Present
+### Frontend Developer | ATAM Digital Solution
+**Aug 2025 – Aug 2026 | Hybrid**
 
-- Developed and maintained complex ERP systems using Next.js and React.js
-- Focused on high-performance and scalable architecture
-- Built dynamic and interactive Dashboards integrated with RESTful APIs
-- Ensured seamless data flow and real-time updates
-- Optimized application performance using Next.js features (SSR/ISR)
-- Managed complex states with React Query
+- Developed and maintained ERP systems and business dashboards using Next.js and React.js, with a focus on scalable architecture.
+- Integrated dashboards with RESTful APIs to ensure smooth data flow and real-time updates.
+- Improved performance using Next.js SSR/ISR and managed complex state with React Query.
 
-### Frontend Web Developer
-**Value Business Planning** | Cairo, Egypt | January 2025 – August 2025
+### Frontend Developer | Value Business Planning
+**Jan 2025 – Aug 2025 | On Site**
 
-- Worked as a front-end developer using React.js
-- Participated in development and improvement of ERP systems
-- Built interactive and flexible user interfaces
-- Enhanced user experience to meet customer needs
-- Adhered to best coding practices and latest web technologies
+- Developed the frontend of a real estate ERP platform managing employees, managers, and supervisors with role-based access.
+- Built KPI dashboards showing total properties, sold vs. remaining units, and each employee's sales count and value.
+- Implemented contract management so contracts are registered and tracked directly on the platform.
+- Built responsive, reusable React.js interfaces aligned with business requirements.
+
+---
+
+## Projects
+
+### Muajarh – Real Estate Rental Platform (Saudi Arabia)
+**Tech:** React.js, TypeScript
+
+- Refactored the frontend of a production rental platform, improving code structure and maintainability.
+- Integrated third-party services, improved form validation, and optimized API handling.
+
+### Taqa Admin – Ministry of Energy (Saudi Arabia)
+**Tech:** Next.js
+
+- Built a tracking and management system for reporting and organizing faults at fuel stations.
+- Implemented RBAC, approval workflows, and RFQ management.
+- Integrated Leaflet maps for geographic management.
 
 ---
 
 ## Education
 
-### Bachelor's Degree in Management Information Systems
-**Hicmis** | 2021 – 2025
+### Bachelor's Degree in Management Information Systems – HICMIS
+**2021 – 2025**
 
-### Route Academy — Front-end Web Development Diploma
-**Route Academy** | July 2024
+---
 
-- Front-end tools: JavaScript, AJAX, JSON, and React.js
-- Development of highly-responsive web-based user interfaces
-- Translate designs, wireframes, and business requirements into solutions
+## Courses
+
+### Route Academy – Diploma in Information Technology (Frontend Web Development)
+**Jul 2024**
+
+- Covered front-end tools: JavaScript, AJAX, JSON, and React.js.
+- Built responsive web interfaces and translated designs, wireframes, and business requirements into clean code.
 
 ---
 
@@ -61,46 +77,14 @@ Junior Frontend Developer specialized in React.js and Next.js, with hands-on exp
 
 | Category | Skills |
 |----------|--------|
-| **Frontend** | HTML, CSS, JavaScript, TypeScript |
-| **Frameworks** | React.js, Next.js, Redux |
-| **Styling** | Bootstrap, Tailwind CSS, SASS |
-| **Tools** | Figma, Adobe XD, Git/GitHub |
-| **APIs** | RESTful APIs, React Query |
+| **Languages** | HTML5, CSS3, JavaScript (ES6+), TypeScript |
+| **Frameworks & Libraries** | React.js, Next.js, Redux Toolkit, React Query |
+| **Styling & UI** | Tailwind CSS, Material UI, Mantine UI, Sass, Bootstrap |
+| **Tools & Practices** | Git, GitHub, REST APIs, Figma, ClickUp, Postman, Swagger |
+| **Other** | Responsive Design, Accessibility Basics, SEO, SSR/ISR |
 
 ---
 
-## Projects
+## Military Service
 
-### Muajarh — Real Estate Rental Platform
-- Dashboard website for real estate rental in Saudi Arabia
-- Third-party integrations, validation logic
-- Optimized API handling
-- **Tech:** React.js, TypeScript
-
-### Manage Real Estate — ERP System
-- Manage real estate business in Saudi Arabia
-- Modular architecture, RBAC
-- Pagination & filtering
-- Loading states & error boundaries
-- **Tech:** React.js, Mantine
-
-### Karaz — Beauty Services Booking
-- Service browsing & booking platform (Riyadh)
-- Pricing alignment with clinics
-- Customer reviews, responsive UI/UX
-- **Tech:** Next.js, Form Handling
-
-### ICBS — School Management
-- Web-based school management system
-- Frontend structure, validation
-- Data flow, UX and performance
-- **Tech:** React.js
-
----
-
-## Core Competencies
-
-- Clean code & performance optimization
-- User-friendly interfaces & responsive design
-- React.js, Next.js, REST APIs & modern tooling
-- ERP systems & business dashboards
+Exempted from Military Service
